@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #0a3d62;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px;
+    background: #82ccdd;
+}
+
+.boton {
+    background: #0a3d62;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.boton:hover {
+    background: #3c6382;
+}
+
+.catalogo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.producto {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    width: 250px;
+    text-align: center;
+}
+
+.producto img {
+    width: 100%;
+    height: auto;
+}
+
+.precio {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.formulario {
+    padding: 20px;
+    background: white;
+    max-width: 500px;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+.formulario input, .formulario textarea, .formulario button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+.exito { color: green; }
+.error { color: red; }
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.btn-catalogo {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #ff4e50; /* Color sólido principal */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px; /* Ligeramente redondeado */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-catalogo:hover {
+    background-color: #e13e40; /* Más oscuro al pasar el mouse */
+    transform: translateY(-2px); /* Efecto sutil */
+}
